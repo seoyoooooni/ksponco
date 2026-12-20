@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-19T05:00+09:00",
+  "updated": "2026-12-20T05:00+09:00",
   "days": [
-    {
-      "date": "2026-12-19",
-      "sky": "흐림",
-      "rain": false,
-      "rainPrevDay": 0,
-      "tempMax": 3
-    },
     {
       "date": "2026-12-20",
       "sky": "흐림",
@@ -27,11 +20,18 @@
       "sky": "맑음",
       "rain": false,
       "rainPrevDay": 0,
-      "tempMax": 6
+      "tempMax": 7
+    },
+    {
+      "date": "2026-12-23",
+      "sky": "맑음",
+      "rain": false,
+      "rainPrevDay": 0,
+      "tempMax": 8
     }
   ],
   "rainHourly": {
-    "start": "2026-12-18T00:00+09:00",
+    "start": "2026-12-19T00:00+09:00",
     "mm": [
       0,
       0,
