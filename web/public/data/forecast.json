@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-21T05:00+09:00",
+  "updated": "2026-12-22T05:00+09:00",
   "days": [
-    {
-      "date": "2026-12-21",
-      "sky": "구름많음",
-      "rain": false,
-      "rainPrevDay": 0,
-      "tempMax": 4
-    },
     {
       "date": "2026-12-22",
       "sky": "구름많음",
       "rain": false,
-      "rainPrevDay": 0,
-      "tempMax": 6
+      "rainPrevDay": 0.1,
+      "tempMax": 7
     },
     {
       "date": "2026-12-23",
-      "sky": "맑음",
+      "sky": "구름많음",
       "rain": false,
       "rainPrevDay": 0,
       "tempMax": 8
     },
     {
       "date": "2026-12-24",
-      "sky": "구름많음",
+      "sky": "맑음",
       "rain": false,
       "rainPrevDay": 0,
       "tempMax": 7
+    },
+    {
+      "date": "2026-12-25",
+      "sky": "맑음",
+      "rain": false,
+      "rainPrevDay": 0,
+      "tempMax": 2
     }
   ],
   "rainHourly": {
-    "start": "2026-12-20T00:00+09:00",
+    "start": "2026-12-21T00:00+09:00",
     "mm": [
       0,
       0,
@@ -51,7 +51,7 @@
       0,
       0,
       0,
-      0,
+      0.1,
       0,
       0,
       0,
